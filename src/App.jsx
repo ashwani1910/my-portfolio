@@ -606,12 +606,14 @@ function App() {
               <h2>Aspiring Software Engineer</h2>
 
               <p className="hero-description">
-                I enjoy solving problems, exploring new
-                technologies, and building practical software
-                applications. Currently developing my skills
-                in programming, data structures and
-                full-stack development.
-              </p>
+                I am a B.Tech student in Computer Science and Information
+                Technology at KIET Group of Institutions, passionate about
+                software engineering, problem-solving, and building practical
+                applications. My technical interests include C, C++, Java,
+                Python, Data Structures and Algorithms, and full-stack
+                development. I enjoy turning ideas into useful software
+                projects while continuously improving my engineering skills.
+                </p>
 
               <div className="hero-actions">
                 <a href="#projects" className="primary-button">
